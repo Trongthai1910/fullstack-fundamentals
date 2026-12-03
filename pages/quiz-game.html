@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="quiz-game.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- start-game -->
+    <div class="quiz-container" id="start-game">
+      <button onclick="in_game()">Start</button>
+    </div>
+    <!-- in game -->
+    <div class="quiz-container" id="in-game">
+      <div class="quiz-header">
+        <div class="question"></div>
+        <div class="remaining-score">
+          <div class="remaining"></div>
+          <div class="score"></div>
+        </div>
+      </div>
+      <div class="answers"></div>
+      <div class="progress-bar">
+        <div class="progress-status"></div>
+      </div>
+    </div>
+    <!-- end-game -->
+    <div class="quiz-container" id="end-game">
+      <div class="result"></div>
+    </div>
+  </div>
+  <script src="quiz-game.js"></script>
+</body>
+
+</html>
